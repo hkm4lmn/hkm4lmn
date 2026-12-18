@@ -39,7 +39,7 @@ A clinical decision-support web app that estimates whether a person with a spina
 ## 🧰 Tools I use
 
 **Languages:** Python · JavaScript (Node.js) · SQL
-**Backend:** FastAPI · Node.js · PostgreSQL
+**Backend:** FastAPI · PostgreSQL
 **ML & data:** scikit-learn · XGBoost · SHAP · pandas · WEKA
 **Tools:** Git · GitHub · Docker
 
