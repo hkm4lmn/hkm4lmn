@@ -4,10 +4,9 @@
 
 I build data-driven web apps: machine learning models with clean APIs and usable frontends on top. Right now I'm finishing my final year project, a clinical prediction tool for spinal cord injury rehabilitation.
 
-- 🎓 Bachelor of Computer Science (Hons.), UiTM · Diploma in Computer Science (2025), CGPA 3.50, Dean's List
+- 🎓 Bachelor of Computer Science (Hons.), UiTM · Diploma in Computer Science (2025), CGPA 3.71, Dean's List
 - 🔬 Interested in applied ML, explainable AI and backend engineering
 - 🛍️ Part-time retail work, which is where some of my side-project ideas come from
-- 🇫🇷 Learning French alongside my CS degree
 
 ---
 
@@ -17,9 +16,9 @@ I build data-driven web apps: machine learning models with clean APIs and usable
 
 A clinical decision-support web app that estimates whether a person with a spinal cord injury will return to work within ten years, and roughly when, and shows the factors behind each estimate.
 
-- **Data:** U.S. NSCISC public dataset; trained on 16,841 patients and tested on a held-out 20%
+- **Data:** U.S. NSCISC public dataset; trained on 15,252 patients (injured 1972–2011, so every 10-year outcome is known) and tested on a held-out 20%
 - **Model:** two layers. Layer 1 predicts return to work (yes / no), Layer 2 the timing (Year 1, 5 or 10). Compares XGBoost, Random Forest and Logistic Regression
-- **Results:** XGBoost reaches 0.744 ROC-AUC and 67.6% accuracy against a 53.9% majority baseline, and 88% accuracy on its high-confidence predictions. The README reports where it falls short, including uneven errors across education groups
+- **Results:** XGBoost reaches 0.735 ROC-AUC and 67.2% accuracy against a 50.9% majority baseline, and 86% accuracy on its high-confidence predictions. The README reports where it falls short, including uneven errors across education groups
 - **Explainability:** per-patient factors from XGBoost's SHAP-style contributions, mapped from NSCISC codes to readable labels
 - **App:** FastAPI backend with login and roles (doctor, therapist, patient, admin), saved patient history and printable reports; React frontend; tests in GitHub Actions
 - **Stack:** Python · scikit-learn · XGBoost · FastAPI · React · Docker
